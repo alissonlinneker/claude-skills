@@ -83,6 +83,10 @@ Transforms messy git history into polished release documentation. Produces three
 
 **Invoke:** `/changelog-writer` or paste a git log.
 
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=alissonlinneker/claude-skills&type=Date)](https://star-history.com/#alissonlinneker/claude-skills&Date)
+
 ## License
 
 MIT
