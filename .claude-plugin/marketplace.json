@@ -1,0 +1,48 @@
+{
+  "name": "alas",
+  "owner": {
+    "name": "Alisson Linneker"
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "description": "Curated collection of professional-grade Claude Code skills for developers, analysts, and professionals"
+  },
+  "plugins": [
+    {
+      "name": "code-reviewer",
+      "version": "1.0.0",
+      "description": "Senior-engineer-quality code reviews with severity levels, line references, fix snippets, and security checklists — structured reports ready to share",
+      "author": {
+        "name": "Alisson Linneker"
+      },
+      "source": "./plugins/code-reviewer"
+    },
+    {
+      "name": "resume-optimizer",
+      "version": "1.0.0",
+      "description": "ATS scoring, keyword gap analysis, and full resume rewrite — produces a ready-to-send resume, not just suggestions",
+      "author": {
+        "name": "Alisson Linneker"
+      },
+      "source": "./plugins/resume-optimizer"
+    },
+    {
+      "name": "sql-assistant",
+      "version": "1.0.0",
+      "description": "Write, explain, optimize, debug, and convert SQL across PostgreSQL, MySQL, BigQuery, Snowflake, SQLite, DuckDB, and dbt",
+      "author": {
+        "name": "Alisson Linneker"
+      },
+      "source": "./plugins/sql-assistant"
+    },
+    {
+      "name": "changelog-writer",
+      "version": "1.0.0",
+      "description": "Generate CHANGELOG.md, GitHub Release notes, and Slack summaries simultaneously from git history, PRs, or free-form descriptions",
+      "author": {
+        "name": "Alisson Linneker"
+      },
+      "source": "./plugins/changelog-writer"
+    }
+  ]
+}

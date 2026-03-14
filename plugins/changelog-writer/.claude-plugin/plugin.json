@@ -1,0 +1,20 @@
+{
+  "name": "changelog-writer",
+  "version": "1.0.0",
+  "description": "Generate CHANGELOG.md, GitHub Release notes, and Slack summaries simultaneously from git history, PRs, or free-form descriptions",
+  "author": {
+    "name": "Alisson Linneker"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/alissonlinneker/claude-skills",
+  "homepage": "https://github.com/alissonlinneker/claude-skills",
+  "keywords": [
+    "changelog",
+    "release-notes",
+    "versioning",
+    "semver",
+    "git",
+    "documentation",
+    "releases"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "sql-assistant",
+  "version": "1.0.0",
+  "description": "Write, explain, optimize, debug, and convert SQL across PostgreSQL, MySQL, BigQuery, Snowflake, SQLite, DuckDB, and dbt",
+  "author": {
+    "name": "Alisson Linneker"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/alissonlinneker/claude-skills",
+  "homepage": "https://github.com/alissonlinneker/claude-skills",
+  "keywords": [
+    "sql",
+    "database",
+    "postgresql",
+    "mysql",
+    "bigquery",
+    "snowflake",
+    "dbt",
+    "query-optimization"
+  ]
+}

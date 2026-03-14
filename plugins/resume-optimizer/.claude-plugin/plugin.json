@@ -1,0 +1,21 @@
+{
+  "name": "resume-optimizer",
+  "version": "1.0.0",
+  "description": "ATS scoring, keyword gap analysis, and full resume rewrite — produces a ready-to-send resume, not just suggestions",
+  "author": {
+    "name": "Alisson Linneker"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/alissonlinneker/claude-skills",
+  "homepage": "https://github.com/alissonlinneker/claude-skills",
+  "keywords": [
+    "resume",
+    "cv",
+    "career",
+    "ats",
+    "job-search",
+    "hiring",
+    "linkedin",
+    "optimization"
+  ]
+}

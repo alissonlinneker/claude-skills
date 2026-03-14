@@ -1,0 +1,21 @@
+{
+  "name": "code-reviewer",
+  "version": "1.0.0",
+  "description": "Senior-engineer-quality code reviews with severity levels, line references, fix snippets, and security checklists — structured reports ready to share",
+  "author": {
+    "name": "Alisson Linneker"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/alissonlinneker/claude-skills",
+  "homepage": "https://github.com/alissonlinneker/claude-skills",
+  "keywords": [
+    "code-review",
+    "review",
+    "bugs",
+    "security",
+    "quality",
+    "linting",
+    "pr-review",
+    "best-practices"
+  ]
+}
