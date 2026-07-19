@@ -10,6 +10,7 @@ Professional-grade skills for [Claude Code](https://docs.anthropic.com/en/docs/c
 | **resume-optimizer** | ATS scoring, keyword gap analysis, and full resume rewrite — produces a ready-to-send resume | `claude plugin install resume-optimizer@alas` |
 | **sql-assistant** | Write, explain, optimize, debug, and convert SQL across 7 dialects + dbt | `claude plugin install sql-assistant@alas` |
 | **changelog-writer** | Generate CHANGELOG.md, GitHub Release notes, and Slack summaries from git history | `claude plugin install changelog-writer@alas` |
+| **hermes-tweet** | Hermes Agent X/Twitter setup, read workflows, and guarded actions | `claude plugin install hermes-tweet@alas` |
 
 ## Quick Start
 
@@ -22,6 +23,7 @@ claude plugin install code-reviewer@alas
 claude plugin install resume-optimizer@alas
 claude plugin install sql-assistant@alas
 claude plugin install changelog-writer@alas
+claude plugin install hermes-tweet@alas
 ```
 
 ## Usage
@@ -49,6 +51,11 @@ Each skill activates automatically when you use relevant trigger phrases:
 > write the changelog
 > create release notes
 > summarize these commits
+
+# Hermes Tweet
+> install Hermes Tweet
+> add Twitter tools to Hermes Agent
+> use tweet_read from Hermes
 ```
 
 ## Skill Details
@@ -82,6 +89,14 @@ Your SQL pair-programmer. Writes production-grade queries from natural language,
 Transforms messy git history into polished release documentation. Produces three formats simultaneously: CHANGELOG.md (Keep a Changelog), GitHub Release notes (user-friendly), and Slack summary (internal). Handles conventional commits, suggests semver bumps, and detects breaking changes automatically.
 
 **Invoke:** `/changelog-writer` or paste a git log.
+
+---
+
+### hermes-tweet
+
+Installs and operates Hermes Tweet as the Hermes Agent plugin for X/Twitter exploration, read workflows, and explicitly gated actions through Xquik. Documents the Hermes runtime install path, `XQUIK_API_KEY` setup, `tweet_explore` and `tweet_read` ordering, and the `HERMES_TWEET_ENABLE_ACTIONS` action gate.
+
+**Invoke:** `/hermes-tweet` or ask to install Hermes Tweet, add Twitter tools to Hermes Agent, or use `tweet_read` from Hermes.
 
 ## Star History
 

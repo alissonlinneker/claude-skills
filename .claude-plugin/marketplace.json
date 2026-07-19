@@ -4,7 +4,7 @@
     "name": "Alisson Linneker"
   },
   "metadata": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Curated collection of professional-grade Claude Code skills for developers, analysts, and professionals"
   },
   "plugins": [
@@ -43,6 +43,15 @@
         "name": "Alisson Linneker"
       },
       "source": "./plugins/changelog-writer"
+    },
+    {
+      "name": "hermes-tweet",
+      "version": "0.1.0",
+      "description": "Hermes Agent X/Twitter setup, read workflows, and guarded action operation",
+      "author": {
+        "name": "Xquik"
+      },
+      "source": "./plugins/hermes-tweet"
     }
   ]
 }
